@@ -344,10 +344,16 @@ A IA apoiou a integração do Bootstrap e a troca do CSS próprio pelas classes 
 
 | Integrante | Matrícula | Contribuição |
 | --- | --- | --- |
-| Enzo Ricardo Santos Vida | 04207511 | Vídeo e apresentação |
-| Samuel Teixeira | 04204648 | Programação e código |
-| Assem Arthur Farias César | 04215431 | _(a equipe preenche)_ |
-| João Victor Bacelar Nascimento | 04213115 | _(a equipe preenche)_ |
-| Heitor Botelho Freire da Silva | 04215617 | _(a equipe preenche)_ |
+## 👥 Equipe
+
+Projeto em grupo da disciplina Front-End Frameworks (ADS, UNAMA).
+
+| Integrante | Contribuição |
+| --- | --- |
+| Enzo Ricardo Santos Vida
+| Samuel Teixeira
+| Assem Arthur Farias César
+| João Victor Bacelar Nascimento
+| Heitor Botelho Freire da Silva
 
 Projeto desenvolvido para a disciplina **Front-End Frameworks** — Análise e Desenvolvimento de Sistemas, UNAMA.
